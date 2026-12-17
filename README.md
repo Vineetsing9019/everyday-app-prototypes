@@ -1,6 +1,6 @@
-# My Apps with Claude Code
+# Everyday App Prototypes
 
-I look for small everyday problems people ignore and turn them into app ideas. Each idea is built as a working prototype that runs on my laptop, with Claude Code. I use AI the right way: as a tool to build better and faster, while the ideas, the decisions and the checking are mine.
+I look for small everyday problems people ignore and turn them into app ideas. Each idea is built as a working prototype that runs on my laptop. I use AI the right way: as a tool to build better and faster, while the ideas, the decisions and the checking are mine.
 
 ## Apps
 
